@@ -1,35 +1,35 @@
 {
-  "checked_at": "2026-11-29T13:59:44+00:00",
+  "checked_at": "2026-11-30T16:40:14+00:00",
   "site": "https://piccolocaratello.com/",
   "pages": [
     {
       "url": "https://piccolocaratello.com/",
       "status": 200,
-      "ms": 1194,
+      "ms": 1217,
       "title": "Piccolo Caratello — Restaurant italien aux Abbesses | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/menu",
       "status": 200,
-      "ms": 1058,
+      "ms": 1366,
       "title": "Menu Piccolo Caratello — Italien aux Abbesses | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/book",
       "status": 200,
-      "ms": 1101,
+      "ms": 855,
       "title": "Réserver — Piccolo Caratello, italien rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/acces",
       "status": 200,
-      "ms": 831,
+      "ms": 967,
       "title": "Accès & horaires — Piccolo Caratello, 8 rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/en",
       "status": 200,
-      "ms": 697,
+      "ms": 984,
       "title": "Piccolo Caratello — Italian Restaurant near Abbesses, Paris"
     }
   ],
@@ -81,11 +81,11 @@
       },
       "fix": null,
       "evidence": [
-        "/ → 200 · 1194 ms",
-        "/menu → 200 · 1058 ms",
-        "/book → 200 · 1101 ms",
-        "/acces → 200 · 831 ms",
-        "/en → 200 · 697 ms"
+        "/ → 200 · 1217 ms",
+        "/menu → 200 · 1366 ms",
+        "/book → 200 · 855 ms",
+        "/acces → 200 · 967 ms",
+        "/en → 200 · 984 ms"
       ]
     },
     {
@@ -349,15 +349,15 @@
         "fr": "La page d’accueil met du temps à répondre"
       },
       "detail": {
-        "en": "The server answered in 801 ms (72 KB of HTML). This is one request from one location, not a full phone-speed test.",
-        "fr": "Le serveur a répondu en 801 ms (72 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
+        "en": "The server answered in 1076 ms (72 KB of HTML). This is one request from one location, not a full phone-speed test.",
+        "fr": "Le serveur a répondu en 1076 ms (72 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
       },
       "fix": {
         "en": "Run PageSpeed Insights on the home page and review hosting and image sizes.",
         "fr": "Lancez PageSpeed Insights sur la page d’accueil et vérifiez l’hébergement et le poids des images."
       },
       "evidence": [
-        "801 ms",
+        "1076 ms",
         "72 KB"
       ]
     },
@@ -401,10 +401,8 @@
     }
   ],
   "changes": {
-    "since": "2026-11-28T13:57:56+00:00",
-    "new": [
-      "speed"
-    ],
+    "since": "2026-11-29T13:59:44+00:00",
+    "new": [],
     "resolved": []
   }
 }
