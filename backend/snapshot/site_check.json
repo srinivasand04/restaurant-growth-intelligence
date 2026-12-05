@@ -1,36 +1,48 @@
 {
-  "checked_at": "2026-12-04T05:47:15+00:00",
+  "checked_at": "2026-12-05T14:05:11+00:00",
   "site": "https://piccolocaratello.com/",
   "pages": [
     {
       "url": "https://piccolocaratello.com/",
       "status": 200,
-      "ms": 1413,
-      "title": "Piccolo Caratello — Restaurant italien aux Abbesses | Paris 18e"
+      "ms": 1783,
+      "title": "Piccolo Caratello : restaurant italien aux Abbesses, midi 7j/7"
     },
     {
       "url": "https://piccolocaratello.com/menu",
       "status": 200,
-      "ms": 1190,
+      "ms": 1585,
       "title": "Menu Piccolo Caratello — Italien aux Abbesses | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/book",
       "status": 200,
-      "ms": 680,
+      "ms": 923,
       "title": "Réserver — Piccolo Caratello, italien rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/acces",
       "status": 200,
-      "ms": 1018,
+      "ms": 960,
       "title": "Accès & horaires — Piccolo Caratello, 8 rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/en",
       "status": 200,
-      "ms": 1095,
+      "ms": 1049,
       "title": "Piccolo Caratello — Italian Restaurant near Abbesses, Paris"
+    },
+    {
+      "url": "https://piccolocaratello.com/evenements",
+      "status": 200,
+      "ms": 1261,
+      "title": "Événements · Piccolo Caratello à Paris"
+    },
+    {
+      "url": "https://piccolocaratello.com/menus-des-fetes",
+      "status": 200,
+      "ms": 952,
+      "title": "Menus des fêtes 2026 · Piccolo Caratello, Montmartre, Paris 18e"
     }
   ],
   "summary": {
@@ -54,8 +66,8 @@
         "fr": "Les moteurs de recherche disposent d’un plan du site"
       },
       "detail": {
-        "en": "robots.txt is reachable and points to a sitemap listing 5 pages.",
-        "fr": "Le fichier robots.txt est accessible et renvoie vers un sitemap de 5 pages."
+        "en": "robots.txt is reachable and points to a sitemap listing 7 pages.",
+        "fr": "Le fichier robots.txt est accessible et renvoie vers un sitemap de 7 pages."
       },
       "fix": null,
       "evidence": [
@@ -64,7 +76,9 @@
         "https://piccolocaratello.com/menu",
         "https://piccolocaratello.com/book",
         "https://piccolocaratello.com/acces",
-        "https://piccolocaratello.com/en"
+        "https://piccolocaratello.com/en",
+        "https://piccolocaratello.com/evenements",
+        "https://piccolocaratello.com/menus-des-fetes"
       ]
     },
     {
@@ -76,16 +90,18 @@
         "fr": "Toutes les pages s’ouvrent"
       },
       "detail": {
-        "en": "All 5 pages listed in the sitemap load correctly.",
-        "fr": "Les 5 pages du sitemap se chargent correctement."
+        "en": "All 7 pages listed in the sitemap load correctly.",
+        "fr": "Les 7 pages du sitemap se chargent correctement."
       },
       "fix": null,
       "evidence": [
-        "/ → 200 · 1413 ms",
-        "/menu → 200 · 1190 ms",
-        "/book → 200 · 680 ms",
-        "/acces → 200 · 1018 ms",
-        "/en → 200 · 1095 ms"
+        "/ → 200 · 1783 ms",
+        "/menu → 200 · 1585 ms",
+        "/book → 200 · 923 ms",
+        "/acces → 200 · 960 ms",
+        "/en → 200 · 1049 ms",
+        "/evenements → 200 · 1261 ms",
+        "/menus-des-fetes → 200 · 952 ms"
       ]
     },
     {
@@ -102,32 +118,39 @@
       },
       "fix": null,
       "evidence": [
-        "/ → “Piccolo Caratello — Restaurant italien aux Abbesses | Paris 18e” (63)",
+        "/ → “Piccolo Caratello : restaurant italien aux Abbesses, midi 7j/7” (62)",
         "/menu → “Menu Piccolo Caratello — Italien aux Abbesses | Paris 18e” (57)",
         "/book → “Réserver — Piccolo Caratello, italien rue Audran | Paris 18e” (60)",
         "/acces → “Accès & horaires — Piccolo Caratello, 8 rue Audran | Paris 18e” (62)",
-        "/en → “Piccolo Caratello — Italian Restaurant near Abbesses, Paris” (59)"
+        "/en → “Piccolo Caratello — Italian Restaurant near Abbesses, Paris” (59)",
+        "/evenements → “Événements · Piccolo Caratello à Paris” (38)",
+        "/menus-des-fetes → “Menus des fêtes 2026 · Piccolo Caratello, Montmartre, Paris 18e” (63)"
       ]
     },
     {
       "id": "descriptions",
       "group": "findability",
-      "status": "pass",
+      "status": "warn",
       "title": {
-        "en": "Every page has a search description",
-        "fr": "Chaque page a une description"
+        "en": "Some search descriptions may be cut off or too thin",
+        "fr": "Certaines descriptions sont trop longues ou trop courtes"
       },
       "detail": {
-        "en": "Descriptions are present and a good length for search results.",
-        "fr": "Les descriptions sont présentes et d’une longueur adaptée aux résultats de recherche."
+        "en": "Descriptions between 70 and 165 characters are usually shown in full.",
+        "fr": "Les descriptions de 70 à 165 caractères s’affichent généralement en entier."
       },
-      "fix": null,
+      "fix": {
+        "en": "Adjust the description length on: /menus-des-fetes.",
+        "fr": "Ajustez la longueur de la description sur : /menus-des-fetes."
+      },
       "evidence": [
-        "/ → 147 characters",
+        "/ → 149 characters",
         "/menu → 143 characters",
         "/book → 153 characters",
         "/acces → 121 characters",
-        "/en → 145 characters"
+        "/en → 145 characters",
+        "/evenements → 164 characters",
+        "/menus-des-fetes → 179 characters"
       ]
     },
     {
@@ -159,11 +182,13 @@
       },
       "fix": null,
       "evidence": [
-        "/ → “Piccolo Caratello Restaurant italien · Rue Audran, Abbesses · Paris 18e”",
+        "/ → “Restaurant italien aux Abbesses, ouvert midi et soir 7j/7”",
         "/menu → “Piccolo CaratelloRestaurant italien rue Audran, aux Abbesses · Paris 18e”",
         "/book → “Réserver une table chez Piccolo Caratello, restaurant italien aux Abbesses (Paris 18e)”",
         "/acces → “Accès et horaires — Piccolo Caratello, restaurant italien aux Abbesses (Paris 18e)”",
-        "/en → “Piccolo Caratello — Italian restaurant near Abbesses, rue Audran”"
+        "/en → “Piccolo Caratello — Italian restaurant near Abbesses, rue Audran”",
+        "/evenements → “Piccolo CaratelloSoirées, dîners et rendez-vous à venir · Paris”",
+        "/menus-des-fetes → “Menus des fêtes”"
       ]
     },
     {
@@ -175,16 +200,16 @@
         "fr": "Les informations du restaurant pour Google sont presque complètes"
       },
       "detail": {
-        "en": "Name, address, phone and hours are declared. Still missing: price range (priceRange), photo (image), map coordinates (geo). Google recommends these for restaurant listings.",
-        "fr": "Nom, adresse, téléphone et horaires sont déclarés. Il manque encore : gamme de prix (priceRange), photo (image), coordonnées GPS (geo). Google recommande ces champs pour les restaurants."
+        "en": "Name, address, phone and hours are declared. Still missing: price range (priceRange), photo (image). Google recommends these for restaurant listings.",
+        "fr": "Nom, adresse, téléphone et horaires sont déclarés. Il manque encore : gamme de prix (priceRange), photo (image). Google recommande ces champs pour les restaurants."
       },
       "fix": {
-        "en": "Ask the web developer to add to the Restaurant JSON-LD: price range (priceRange), photo (image), map coordinates (geo).",
-        "fr": "Demandez au développeur du site d’ajouter au JSON-LD Restaurant : gamme de prix (priceRange), photo (image), coordonnées GPS (geo)."
+        "en": "Ask the web developer to add to the Restaurant JSON-LD: price range (priceRange), photo (image).",
+        "fr": "Demandez au développeur du site d’ajouter au JSON-LD Restaurant : gamme de prix (priceRange), photo (image)."
       },
       "evidence": [
-        "✓ name, address, telephone, openingHoursSpecification, hasMenu, servesCuisine",
-        "✗ priceRange, image, geo"
+        "✓ name, address, telephone, openingHoursSpecification, hasMenu, servesCuisine, geo",
+        "✗ priceRange, image"
       ]
     },
     {
@@ -335,30 +360,27 @@
         "fr": "Ajoutez une image de partage (og:image, environ 1200×630 px) montrant le meilleur plat du restaurant."
       },
       "evidence": [
-        "og:title → Piccolo Caratello — Restaurant italien aux Abbesses | Paris 18e",
-        "og:description → Piccolo Caratello, restaurant italien au 8 rue Audran, aux Abbesses (Paris 18e) : antipasti, pâtes fraîches, raviolis, risottos, lasagnes, viandes.",
+        "og:title → Piccolo Caratello : restaurant italien aux Abbesses, midi 7j/7",
+        "og:description → Piccolo Caratello, restaurant italien aux Abbesses (8 rue Audran) : déjeuner tous les jours, rigatoni, gnocchi, raviolis, risottos, aussi à emporter.",
         "og:image → none"
       ]
     },
     {
       "id": "speed",
       "group": "mobile_sharing",
-      "status": "warn",
+      "status": "pass",
       "title": {
-        "en": "The home page is slow to answer",
-        "fr": "La page d’accueil met du temps à répondre"
+        "en": "The home page answers quickly",
+        "fr": "La page d’accueil répond rapidement"
       },
       "detail": {
-        "en": "The server answered in 1084 ms (72 KB of HTML). This is one request from one location, not a full phone-speed test.",
-        "fr": "Le serveur a répondu en 1084 ms (72 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
+        "en": "The server answered in 616 ms (92 KB of HTML). This is one request from one location, not a full phone-speed test.",
+        "fr": "Le serveur a répondu en 616 ms (92 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
       },
-      "fix": {
-        "en": "Run PageSpeed Insights on the home page and review hosting and image sizes.",
-        "fr": "Lancez PageSpeed Insights sur la page d’accueil et vérifiez l’hébergement et le poids des images."
-      },
+      "fix": null,
       "evidence": [
-        "1084 ms",
-        "72 KB"
+        "616 ms",
+        "92 KB"
       ]
     },
     {
@@ -389,20 +411,32 @@
         "fr": "Les liens menu, livraison et avis fonctionnent"
       },
       "detail": {
-        "en": "3 of 3 outgoing links were opened successfully.",
-        "fr": "3 liens sortants sur 3 ont été ouverts avec succès."
+        "en": "11 of 11 outgoing links were opened successfully.",
+        "fr": "11 liens sortants sur 11 ont été ouverts avec succès."
       },
       "fix": null,
       "evidence": [
+        "alcaratello.com → OK",
+        "pizzacaratello.com → OK",
         "maps.google.com → OK",
         "localisr.app → OK",
-        "google.com → OK"
+        "google.com → OK",
+        "hindflnvbnqaunwodgev.supabase.co → OK",
+        "hindflnvbnqaunwodgev.supabase.co → OK",
+        "hindflnvbnqaunwodgev.supabase.co → OK",
+        "hindflnvbnqaunwodgev.supabase.co → OK",
+        "hindflnvbnqaunwodgev.supabase.co → OK",
+        "hindflnvbnqaunwodgev.supabase.co → OK"
       ]
     }
   ],
   "changes": {
-    "since": "2026-12-03T04:42:52+00:00",
-    "new": [],
-    "resolved": []
+    "since": "2026-12-04T05:47:15+00:00",
+    "new": [
+      "descriptions"
+    ],
+    "resolved": [
+      "speed"
+    ]
   }
 }
