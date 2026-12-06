@@ -1,47 +1,47 @@
 {
-  "checked_at": "2026-12-05T14:05:11+00:00",
+  "checked_at": "2026-12-06T14:14:53+00:00",
   "site": "https://piccolocaratello.com/",
   "pages": [
     {
       "url": "https://piccolocaratello.com/",
       "status": 200,
-      "ms": 1783,
+      "ms": 1081,
       "title": "Piccolo Caratello : restaurant italien aux Abbesses, midi 7j/7"
     },
     {
       "url": "https://piccolocaratello.com/menu",
       "status": 200,
-      "ms": 1585,
+      "ms": 899,
       "title": "Menu Piccolo Caratello — Italien aux Abbesses | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/book",
       "status": 200,
-      "ms": 923,
+      "ms": 781,
       "title": "Réserver — Piccolo Caratello, italien rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/acces",
       "status": 200,
-      "ms": 960,
+      "ms": 720,
       "title": "Accès & horaires — Piccolo Caratello, 8 rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/en",
       "status": 200,
-      "ms": 1049,
+      "ms": 712,
       "title": "Piccolo Caratello — Italian Restaurant near Abbesses, Paris"
     },
     {
       "url": "https://piccolocaratello.com/evenements",
       "status": 200,
-      "ms": 1261,
+      "ms": 709,
       "title": "Événements · Piccolo Caratello à Paris"
     },
     {
       "url": "https://piccolocaratello.com/menus-des-fetes",
       "status": 200,
-      "ms": 952,
+      "ms": 635,
       "title": "Menus des fêtes 2026 · Piccolo Caratello, Montmartre, Paris 18e"
     }
   ],
@@ -95,13 +95,13 @@
       },
       "fix": null,
       "evidence": [
-        "/ → 200 · 1783 ms",
-        "/menu → 200 · 1585 ms",
-        "/book → 200 · 923 ms",
-        "/acces → 200 · 960 ms",
-        "/en → 200 · 1049 ms",
-        "/evenements → 200 · 1261 ms",
-        "/menus-des-fetes → 200 · 952 ms"
+        "/ → 200 · 1081 ms",
+        "/menu → 200 · 899 ms",
+        "/book → 200 · 781 ms",
+        "/acces → 200 · 720 ms",
+        "/en → 200 · 712 ms",
+        "/evenements → 200 · 709 ms",
+        "/menus-des-fetes → 200 · 635 ms"
       ]
     },
     {
@@ -374,12 +374,12 @@
         "fr": "La page d’accueil répond rapidement"
       },
       "detail": {
-        "en": "The server answered in 616 ms (92 KB of HTML). This is one request from one location, not a full phone-speed test.",
-        "fr": "Le serveur a répondu en 616 ms (92 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
+        "en": "The server answered in 763 ms (92 KB of HTML). This is one request from one location, not a full phone-speed test.",
+        "fr": "Le serveur a répondu en 763 ms (92 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
       },
       "fix": null,
       "evidence": [
-        "616 ms",
+        "763 ms",
         "92 KB"
       ]
     },
@@ -431,12 +431,8 @@
     }
   ],
   "changes": {
-    "since": "2026-12-04T05:47:15+00:00",
-    "new": [
-      "descriptions"
-    ],
-    "resolved": [
-      "speed"
-    ]
+    "since": "2026-12-05T14:05:11+00:00",
+    "new": [],
+    "resolved": []
   }
 }
