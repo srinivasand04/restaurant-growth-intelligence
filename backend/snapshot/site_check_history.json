@@ -330,5 +330,21 @@
   ],
   "rating": 4.7,
   "reviews": 601
+ },
+ {
+  "date": "2026-12-16",
+  "pass": 12,
+  "warn": 5,
+  "fail": 0,
+  "unknown": 0,
+  "problems": [
+   "descriptions",
+   "language",
+   "schema",
+   "social_preview",
+   "speed"
+  ],
+  "rating": 4.7,
+  "reviews": 601
  }
 ]
