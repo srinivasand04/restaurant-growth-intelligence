@@ -1,53 +1,53 @@
 {
-  "checked_at": "2026-12-17T11:29:46+00:00",
+  "checked_at": "2026-12-18T10:59:05+00:00",
   "site": "https://piccolocaratello.com/",
   "pages": [
     {
       "url": "https://piccolocaratello.com/",
       "status": 200,
-      "ms": 1117,
+      "ms": 1303,
       "title": "Piccolo Caratello : restaurant italien aux Abbesses, midi 7j/7"
     },
     {
       "url": "https://piccolocaratello.com/menu",
       "status": 200,
-      "ms": 1209,
+      "ms": 1491,
       "title": "Menu Piccolo Caratello — Italien aux Abbesses | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/book",
       "status": 200,
-      "ms": 720,
+      "ms": 634,
       "title": "Réserver — Piccolo Caratello, italien rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/acces",
       "status": 200,
-      "ms": 799,
+      "ms": 925,
       "title": "Accès & horaires — Piccolo Caratello, 8 rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/en",
       "status": 200,
-      "ms": 875,
+      "ms": 836,
       "title": "Piccolo Caratello — Italian Restaurant near Abbesses, Paris"
     },
     {
       "url": "https://piccolocaratello.com/evenements",
       "status": 200,
-      "ms": 673,
+      "ms": 574,
       "title": "Événements · Piccolo Caratello à Paris"
     },
     {
       "url": "https://piccolocaratello.com/menus-des-fetes",
       "status": 200,
-      "ms": 444,
+      "ms": 950,
       "title": "Menus des fêtes 2026 · Piccolo Caratello, Montmartre, Paris 18e"
     }
   ],
   "summary": {
-    "pass": 12,
-    "warn": 5,
+    "pass": 13,
+    "warn": 4,
     "fail": 0,
     "unknown": 0
   },
@@ -95,13 +95,13 @@
       },
       "fix": null,
       "evidence": [
-        "/ → 200 · 1117 ms",
-        "/menu → 200 · 1209 ms",
-        "/book → 200 · 720 ms",
-        "/acces → 200 · 799 ms",
-        "/en → 200 · 875 ms",
-        "/evenements → 200 · 673 ms",
-        "/menus-des-fetes → 200 · 444 ms"
+        "/ → 200 · 1303 ms",
+        "/menu → 200 · 1491 ms",
+        "/book → 200 · 634 ms",
+        "/acces → 200 · 925 ms",
+        "/en → 200 · 836 ms",
+        "/evenements → 200 · 574 ms",
+        "/menus-des-fetes → 200 · 950 ms"
       ]
     },
     {
@@ -200,16 +200,16 @@
         "fr": "Les informations du restaurant pour Google sont presque complètes"
       },
       "detail": {
-        "en": "Name, address, phone and hours are declared. Still missing: price range (priceRange), photo (image). Google recommends these for restaurant listings.",
-        "fr": "Nom, adresse, téléphone et horaires sont déclarés. Il manque encore : gamme de prix (priceRange), photo (image). Google recommande ces champs pour les restaurants."
+        "en": "Name, address, phone and hours are declared. Still missing: price range (priceRange). Google recommends these for restaurant listings.",
+        "fr": "Nom, adresse, téléphone et horaires sont déclarés. Il manque encore : gamme de prix (priceRange). Google recommande ces champs pour les restaurants."
       },
       "fix": {
-        "en": "Ask the web developer to add to the Restaurant JSON-LD: price range (priceRange), photo (image).",
-        "fr": "Demandez au développeur du site d’ajouter au JSON-LD Restaurant : gamme de prix (priceRange), photo (image)."
+        "en": "Ask the web developer to add to the Restaurant JSON-LD: price range (priceRange).",
+        "fr": "Demandez au développeur du site d’ajouter au JSON-LD Restaurant : gamme de prix (priceRange)."
       },
       "evidence": [
-        "✓ name, address, telephone, openingHoursSpecification, hasMenu, servesCuisine, geo",
-        "✗ priceRange, image"
+        "✓ name, address, telephone, openingHoursSpecification, hasMenu, servesCuisine, image, geo",
+        "✗ priceRange"
       ]
     },
     {
@@ -346,23 +346,20 @@
     {
       "id": "social_preview",
       "group": "mobile_sharing",
-      "status": "warn",
+      "status": "pass",
       "title": {
-        "en": "Shared links show no photo",
-        "fr": "Les liens partagés n’affichent pas de photo"
+        "en": "Shared links show a full preview",
+        "fr": "Les liens partagés affichent un aperçu complet"
       },
       "detail": {
-        "en": "When a guest shares the site on WhatsApp, Instagram or Facebook, the preview has no image. A food photo is what makes friends tap the link.",
-        "fr": "Quand un client partage le site sur WhatsApp, Instagram ou Facebook, l’aperçu n’a pas d’image. Une photo de plat est ce qui donne envie de cliquer."
+        "en": "When someone shares the site on WhatsApp, Instagram or Facebook, a title, text and photo appear.",
+        "fr": "Quand quelqu’un partage le site sur WhatsApp, Instagram ou Facebook, un titre, un texte et une photo apparaissent."
       },
-      "fix": {
-        "en": "Add a share image (og:image, about 1200×630 px) showing the restaurant’s best dish.",
-        "fr": "Ajoutez une image de partage (og:image, environ 1200×630 px) montrant le meilleur plat du restaurant."
-      },
+      "fix": null,
       "evidence": [
         "og:title → Piccolo Caratello : restaurant italien aux Abbesses, midi 7j/7",
         "og:description → Piccolo Caratello, restaurant italien aux Abbesses (8 rue Audran) : déjeuner tous les jours, rigatoni, gnocchi, raviolis, risottos, aussi à emporter.",
-        "og:image → none"
+        "og:image → https://hindflnvbnqaunwodgev.supabase.co/storage/v1/object/public/uploads/site/piccolo-caratello/DSC07281-scaled-1.webp"
       ]
     },
     {
@@ -374,16 +371,16 @@
         "fr": "La page d’accueil met du temps à répondre"
       },
       "detail": {
-        "en": "The server answered in 866 ms (92 KB of HTML). This is one request from one location, not a full phone-speed test.",
-        "fr": "Le serveur a répondu en 866 ms (92 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
+        "en": "The server answered in 1111 ms (90 KB of HTML). This is one request from one location, not a full phone-speed test.",
+        "fr": "Le serveur a répondu en 1111 ms (90 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
       },
       "fix": {
         "en": "Run PageSpeed Insights on the home page and review hosting and image sizes.",
         "fr": "Lancez PageSpeed Insights sur la page d’accueil et vérifiez l’hébergement et le poids des images."
       },
       "evidence": [
-        "866 ms",
-        "92 KB"
+        "1111 ms",
+        "90 KB"
       ]
     },
     {
@@ -434,8 +431,10 @@
     }
   ],
   "changes": {
-    "since": "2026-12-16T15:51:38+00:00",
+    "since": "2026-12-17T11:29:46+00:00",
     "new": [],
-    "resolved": []
+    "resolved": [
+      "social_preview"
+    ]
   }
 }
