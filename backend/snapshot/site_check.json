@@ -1,53 +1,53 @@
 {
-  "checked_at": "2026-12-20T10:38:29+00:00",
+  "checked_at": "2026-12-21T12:44:44+00:00",
   "site": "https://piccolocaratello.com/",
   "pages": [
     {
       "url": "https://piccolocaratello.com/",
       "status": 200,
-      "ms": 1193,
+      "ms": 1091,
       "title": "Piccolo Caratello : restaurant italien aux Abbesses, midi 7j/7"
     },
     {
       "url": "https://piccolocaratello.com/menu",
       "status": 200,
-      "ms": 1412,
+      "ms": 1716,
       "title": "Menu Piccolo Caratello — Italien aux Abbesses | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/book",
       "status": 200,
-      "ms": 781,
+      "ms": 943,
       "title": "Réserver — Piccolo Caratello, italien rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/acces",
       "status": 200,
-      "ms": 830,
+      "ms": 1036,
       "title": "Accès & horaires — Piccolo Caratello, 8 rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/en",
       "status": 200,
-      "ms": 1193,
+      "ms": 1277,
       "title": "Piccolo Caratello — Italian Restaurant near Abbesses, Paris"
     },
     {
       "url": "https://piccolocaratello.com/evenements",
       "status": 200,
-      "ms": 815,
+      "ms": 942,
       "title": "Événements · Piccolo Caratello à Paris"
     },
     {
       "url": "https://piccolocaratello.com/menus-des-fetes",
       "status": 200,
-      "ms": 719,
+      "ms": 960,
       "title": "Menus des fêtes 2026 · Piccolo Caratello, Montmartre, Paris 18e"
     }
   ],
   "summary": {
-    "pass": 14,
-    "warn": 3,
+    "pass": 15,
+    "warn": 2,
     "fail": 0,
     "unknown": 0
   },
@@ -95,13 +95,13 @@
       },
       "fix": null,
       "evidence": [
-        "/ → 200 · 1193 ms",
-        "/menu → 200 · 1412 ms",
-        "/book → 200 · 781 ms",
-        "/acces → 200 · 830 ms",
-        "/en → 200 · 1193 ms",
-        "/evenements → 200 · 815 ms",
-        "/menus-des-fetes → 200 · 719 ms"
+        "/ → 200 · 1091 ms",
+        "/menu → 200 · 1716 ms",
+        "/book → 200 · 943 ms",
+        "/acces → 200 · 1036 ms",
+        "/en → 200 · 1277 ms",
+        "/evenements → 200 · 942 ms",
+        "/menus-des-fetes → 200 · 960 ms"
       ]
     },
     {
@@ -362,22 +362,19 @@
     {
       "id": "speed",
       "group": "mobile_sharing",
-      "status": "warn",
+      "status": "pass",
       "title": {
-        "en": "The home page is slow to answer",
-        "fr": "La page d’accueil met du temps à répondre"
+        "en": "The home page answers quickly",
+        "fr": "La page d’accueil répond rapidement"
       },
       "detail": {
-        "en": "The server answered in 852 ms (90 KB of HTML). This is one request from one location, not a full phone-speed test.",
-        "fr": "Le serveur a répondu en 852 ms (90 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
+        "en": "The server answered in 686 ms (91 KB of HTML). This is one request from one location, not a full phone-speed test.",
+        "fr": "Le serveur a répondu en 686 ms (91 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
       },
-      "fix": {
-        "en": "Run PageSpeed Insights on the home page and review hosting and image sizes.",
-        "fr": "Lancez PageSpeed Insights sur la page d’accueil et vérifiez l’hébergement et le poids des images."
-      },
+      "fix": null,
       "evidence": [
-        "852 ms",
-        "90 KB"
+        "686 ms",
+        "91 KB"
       ]
     },
     {
@@ -428,8 +425,10 @@
     }
   ],
   "changes": {
-    "since": "2026-12-19T10:30:43+00:00",
+    "since": "2026-12-20T10:38:29+00:00",
     "new": [],
-    "resolved": []
+    "resolved": [
+      "speed"
+    ]
   }
 }

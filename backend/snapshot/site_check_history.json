@@ -405,5 +405,18 @@
   ],
   "rating": 4.7,
   "reviews": 602
+ },
+ {
+  "date": "2026-12-21",
+  "pass": 15,
+  "warn": 2,
+  "fail": 0,
+  "unknown": 0,
+  "problems": [
+   "language",
+   "schema"
+  ],
+  "rating": 4.7,
+  "reviews": 602
  }
 ]
