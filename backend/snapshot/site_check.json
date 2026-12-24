@@ -1,59 +1,59 @@
 {
-  "checked_at": "2026-12-23T12:02:43+00:00",
+  "checked_at": "2026-12-24T12:11:57+00:00",
   "site": "https://piccolocaratello.com/",
   "pages": [
     {
       "url": "https://piccolocaratello.com/",
       "status": 200,
-      "ms": 1346,
+      "ms": 1306,
       "title": "Piccolo Caratello : restaurant italien aux Abbesses, midi 7j/7"
     },
     {
       "url": "https://piccolocaratello.com/menu",
       "status": 200,
-      "ms": 1512,
+      "ms": 1403,
       "title": "Menu Piccolo Caratello — Italien aux Abbesses | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/book",
       "status": 200,
-      "ms": 965,
+      "ms": 525,
       "title": "Réserver — Piccolo Caratello, italien rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/acces",
       "status": 200,
-      "ms": 945,
+      "ms": 1040,
       "title": "Accès & horaires — Piccolo Caratello, 8 rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/en",
       "status": 200,
-      "ms": 889,
+      "ms": 968,
       "title": "Piccolo Caratello — Italian Restaurant near Abbesses, Paris"
     },
     {
       "url": "https://piccolocaratello.com/evenements",
       "status": 200,
-      "ms": 937,
+      "ms": 558,
       "title": "Événements · Piccolo Caratello à Paris"
     },
     {
       "url": "https://piccolocaratello.com/menus-des-fetes",
       "status": 200,
-      "ms": 914,
+      "ms": 563,
       "title": "Menus des fêtes 2026 · Piccolo Caratello, Montmartre, Paris 18e"
     }
   ],
   "summary": {
-    "pass": 14,
-    "warn": 3,
+    "pass": 15,
+    "warn": 2,
     "fail": 0,
     "unknown": 0
   },
   "reputation": {
     "rating": 4.7,
-    "reviews": 603,
+    "reviews": 604,
     "source": "https://piccolocaratello.com/"
   },
   "checks": [
@@ -95,13 +95,13 @@
       },
       "fix": null,
       "evidence": [
-        "/ → 200 · 1346 ms",
-        "/menu → 200 · 1512 ms",
-        "/book → 200 · 965 ms",
-        "/acces → 200 · 945 ms",
-        "/en → 200 · 889 ms",
-        "/evenements → 200 · 937 ms",
-        "/menus-des-fetes → 200 · 914 ms"
+        "/ → 200 · 1306 ms",
+        "/menu → 200 · 1403 ms",
+        "/book → 200 · 525 ms",
+        "/acces → 200 · 1040 ms",
+        "/en → 200 · 968 ms",
+        "/evenements → 200 · 558 ms",
+        "/menus-des-fetes → 200 · 563 ms"
       ]
     },
     {
@@ -130,26 +130,23 @@
     {
       "id": "descriptions",
       "group": "findability",
-      "status": "warn",
+      "status": "pass",
       "title": {
-        "en": "Some search descriptions may be cut off or too thin",
-        "fr": "Certaines descriptions sont trop longues ou trop courtes"
+        "en": "Every page has a search description",
+        "fr": "Chaque page a une description"
       },
       "detail": {
-        "en": "Descriptions between 70 and 165 characters are usually shown in full.",
-        "fr": "Les descriptions de 70 à 165 caractères s’affichent généralement en entier."
+        "en": "Descriptions are present and a good length for search results.",
+        "fr": "Les descriptions sont présentes et d’une longueur adaptée aux résultats de recherche."
       },
-      "fix": {
-        "en": "Adjust the description length on: /evenements.",
-        "fr": "Ajustez la longueur de la description sur : /evenements."
-      },
+      "fix": null,
       "evidence": [
         "/ → 149 characters",
         "/menu → 143 characters",
         "/book → 153 characters",
         "/acces → 121 characters",
         "/en → 145 characters",
-        "/evenements → 46 characters",
+        "/evenements → 164 characters",
         "/menus-des-fetes → 143 characters"
       ]
     },
@@ -371,13 +368,13 @@
         "fr": "La page d’accueil répond rapidement"
       },
       "detail": {
-        "en": "The server answered in 763 ms (79 KB of HTML). This is one request from one location, not a full phone-speed test.",
-        "fr": "Le serveur a répondu en 763 ms (79 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
+        "en": "The server answered in 785 ms (92 KB of HTML). This is one request from one location, not a full phone-speed test.",
+        "fr": "Le serveur a répondu en 785 ms (92 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
       },
       "fix": null,
       "evidence": [
-        "763 ms",
-        "79 KB"
+        "785 ms",
+        "92 KB"
       ]
     },
     {
@@ -428,8 +425,10 @@
     }
   ],
   "changes": {
-    "since": "2026-12-22T12:28:43+00:00",
+    "since": "2026-12-23T12:02:43+00:00",
     "new": [],
-    "resolved": []
+    "resolved": [
+      "descriptions"
+    ]
   }
 }
