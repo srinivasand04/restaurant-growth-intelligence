@@ -1,35 +1,35 @@
 {
-  "checked_at": "2027-01-01T13:27:39+00:00",
+  "checked_at": "2027-01-02T11:59:16+00:00",
   "site": "https://piccolocaratello.com/",
   "pages": [
     {
       "url": "https://piccolocaratello.com/",
       "status": 200,
-      "ms": 1319,
+      "ms": 2391,
       "title": "Piccolo Caratello : restaurant italien aux Abbesses, midi 7j/7"
     },
     {
       "url": "https://piccolocaratello.com/menu",
       "status": 200,
-      "ms": 1306,
+      "ms": 1247,
       "title": "Menu Piccolo Caratello — Italien aux Abbesses | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/book",
       "status": 200,
-      "ms": 934,
+      "ms": 969,
       "title": "Réserver — Piccolo Caratello, italien rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/acces",
       "status": 200,
-      "ms": 700,
+      "ms": 983,
       "title": "Accès & horaires — Piccolo Caratello, 8 rue Audran | Paris 18e"
     },
     {
       "url": "https://piccolocaratello.com/en",
       "status": 200,
-      "ms": 677,
+      "ms": 1181,
       "title": "Piccolo Caratello — Italian Restaurant near Abbesses, Paris"
     }
   ],
@@ -41,7 +41,7 @@
   },
   "reputation": {
     "rating": 4.7,
-    "reviews": 607,
+    "reviews": 608,
     "source": "https://piccolocaratello.com/"
   },
   "checks": [
@@ -81,11 +81,11 @@
       },
       "fix": null,
       "evidence": [
-        "/ → 200 · 1319 ms",
-        "/menu → 200 · 1306 ms",
-        "/book → 200 · 934 ms",
-        "/acces → 200 · 700 ms",
-        "/en → 200 · 677 ms"
+        "/ → 200 · 2391 ms",
+        "/menu → 200 · 1247 ms",
+        "/book → 200 · 969 ms",
+        "/acces → 200 · 983 ms",
+        "/en → 200 · 1181 ms"
       ]
     },
     {
@@ -346,12 +346,12 @@
         "fr": "La page d’accueil répond rapidement"
       },
       "detail": {
-        "en": "The server answered in 720 ms (73 KB of HTML). This is one request from one location, not a full phone-speed test.",
-        "fr": "Le serveur a répondu en 720 ms (73 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
+        "en": "The server answered in 706 ms (73 KB of HTML). This is one request from one location, not a full phone-speed test.",
+        "fr": "Le serveur a répondu en 706 ms (73 Ko de HTML). Il s’agit d’une seule requête depuis un seul endroit, pas d’un test complet sur téléphone."
       },
       "fix": null,
       "evidence": [
-        "720 ms",
+        "706 ms",
         "73 KB"
       ]
     },
@@ -397,11 +397,8 @@
     }
   ],
   "changes": {
-    "since": "2026-12-31T12:55:10+00:00",
+    "since": "2027-01-01T13:27:39+00:00",
     "new": [],
-    "resolved": [
-      "descriptions",
-      "speed"
-    ]
+    "resolved": []
   }
 }

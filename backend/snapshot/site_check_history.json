@@ -571,5 +571,18 @@
   ],
   "rating": 4.7,
   "reviews": 607
+ },
+ {
+  "date": "2027-01-02",
+  "pass": 15,
+  "warn": 2,
+  "fail": 0,
+  "unknown": 0,
+  "problems": [
+   "language",
+   "schema"
+  ],
+  "rating": 4.7,
+  "reviews": 608
  }
 ]
